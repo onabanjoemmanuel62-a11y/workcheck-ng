@@ -4,10 +4,11 @@
 
 ## Tech Stack
 - **Frontend:** React (Vite) + Tailwind CSS + React Router + Recharts + Lucide React → Vercel
-- **Backend:** Node.js + Express + Firebase Admin (Cloud Firestore) → Render
+- **Backend:** Node.js + Express + Firebase Admin (Cloud Firestore) → Vercel Serverless
 - **Anti-Spam & Safety:** `express-rate-limit` (in-memory, zero IP logging), hidden `website` honeypot field, and 5-report auto-hide for reviews and comments.
 
 ## API Routes
+- `GET /api/health` — API health check
 - `GET /api/reviews/feed` — Global X/FB-style feed of latest anonymous posts
 - `GET /api/companies?search=` — Recently reviewed companies & search
 - `GET /api/companies/:slug` — Company profile, Red Flag Scorecard & posts
@@ -28,4 +29,5 @@
 - [x] Home Page (`/`) upgraded to 2-column X/FB-style live anonymous feed + searchable company directory
 - [x] Anonymous "Same Experience" upvote reactions on posts
 - [x] Feed Filters (Location dropdown & Red/Green Flag pills)
-- [ ] Production deployment (Backend on Render + Frontend on Vercel)
+- [x] Vercel Serverless deployment config (`server/vercel.json`, `client/vercel.json`, `.gitignore`)
+- [ ] Live on Vercel (Frontend + Backend)
