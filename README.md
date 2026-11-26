@@ -2,6 +2,10 @@
 
 100% anonymous Nigerian workplace review platform, red-flag checker, and social feed. No accounts, no logins, no emails, and zero IP storage.
 
+## Live Links
+- **Frontend:** https://workcheck-ng-72qi.vercel.app
+- **Backend API:** https://workcheck-ng.vercel.app/api/health
+
 ## Tech Stack
 - **Frontend:** React (Vite) + Tailwind CSS + React Router + Recharts + Lucide React → Vercel
 - **Backend:** Node.js + Express + Firebase Admin (Cloud Firestore) → Vercel Serverless
@@ -30,4 +34,4 @@
 - [x] Anonymous "Same Experience" upvote reactions on posts
 - [x] Feed Filters (Location dropdown & Red/Green Flag pills)
 - [x] Vercel Serverless deployment config (`server/vercel.json`, `client/vercel.json`, `.gitignore`)
-- [ ] Live on Vercel (Frontend + Backend)
+- [x] Live on Vercel (Frontend + Backend)
